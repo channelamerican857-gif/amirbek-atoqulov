@@ -1,0 +1,28 @@
+{
+  "name": "qisqa-video-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/google-fonts": "^4.0.494",
+    "@remotion/player": "4.0.x",
+    "@remotion/web-renderer": "4.0.x",
+    "@remotion/zod-types": "^4.0.494",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "typescript": "5.8",
+    "vite": "^8.1.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.3"
+  }
+}
